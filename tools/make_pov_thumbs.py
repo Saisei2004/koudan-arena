@@ -129,7 +129,20 @@ def compose(img, k, a, b, shooter_team_m, role, hook):
     f3 = F(34)
     d.rectangle([40, H - 70, 52, H - 30], fill=col)
     stroke_text(d, (64, H - 74), lab, f3, (255, 255, 255), 5)
-    return im
+    return stamp_logo(im)
+
+
+def stamp_logo(im):
+    """右下にロゴ（tools/make_logo.py で作ったもの）を小さく入れる"""
+    p = os.path.join(ROOT, 'docs', 'images', 'brand', 'logo-dark.png')
+    if not os.path.exists(p):
+        return im
+    lg = Image.open(p).convert('RGBA')
+    w = 250
+    lg = lg.resize((w, round(lg.height * w / lg.width)), Image.LANCZOS)
+    im = im.convert('RGBA')
+    im.alpha_composite(lg, (im.width - w - 28, im.height - lg.height - 22))
+    return im.convert('RGB')
 
 
 def main():

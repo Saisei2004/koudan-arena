@@ -1,4 +1,11 @@
-# 光弾アリーナ ― 8 つの AI を一晩戦わせてみた
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/brand/logo-dark.svg">
+    <img src="docs/images/brand/logo-light.svg" width="560" alt="光弾アリーナ">
+  </picture>
+</h1>
+
+<p align="center"><b>8 つの AI を一晩戦わせてみた</b></p>
 
 <p align="center">
   <img src="docs/images/hero.gif" width="720" alt="試合の様子（紫＝集団学習、青＝PPO）">
@@ -120,7 +127,7 @@ koudan-arena/
 │   └── qlearn/  league/  codeevo/  search/
 ├── ladder/            ← 審判（1 時間ごとの総当たり・Elo・本番）と動画づくり
 ├── results/           ← 全試合の記録と点数（グラフの元データ）
-├── tools/             ← グラフと紹介動画を作るスクリプト
+├── tools/             ← グラフ・動画・サムネイル・ロゴを作るスクリプト
 └── docs/              ← 解説（下の表）
 ```
 

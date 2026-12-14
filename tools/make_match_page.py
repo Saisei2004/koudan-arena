@@ -82,34 +82,36 @@ def main():
             v = vids[str(k)]
             p = w[(a, b)][0] / w[(a, b)][1]
             fav, pf = (a, p) if p >= 0.5 else (b, 1 - p)
-            thumb(k, a, b, os.path.join(ROOT, 'docs', 'images', 'matches', f'{k:02d}.jpg'))
             rows.append(dict(k=k, a=a, b=b, p=p, fav=fav, pf=pf, v=v, note=notes.get(str(k), '')))
 
-    L = ['# 試合ガイド：本番の総当たり 全 28 組', '',
-         '本番では 8 手法が全員と 256 試合ずつ戦いました。そのうち **各組 1 試合ずつ** を動画にしています。',
-         '画像を押すと YouTube の動画（音なし・1 分前後）が開きます。', '',
-         '- **256 試合の結果**：その組み合わせで本当に強いのはどちらか',
-         '- **この動画の試合**：たまたま動画にした 1 試合の結果。256 試合の結果と逆になることもあります（＝番狂わせ）', '',
-         '各手法の中身は [8 つの手法](02_methods.md) にあります。', '']
-    for i in range(8):
-        a = ORDER[i]
-        grp = [r for r in rows if r['a'] == a]
-        if not grp:
-            continue
-        L += [f'## {JA[a]}の試合', '']
-        L += ['| 動画 | 組み合わせ | 256 試合の結果 | この動画の試合 | ひとこと |', '|---|---|---|---|---|']
-        for r in grp:
-            v = r['v']
-            img = f'<img src="images/matches/{r["k"]:02d}.jpg" width="200">'
-            cell = f'<a href="https://youtu.be/{v["yt"]}">{img}</a>' if v.get('yt') else img + '<br><sub>動画は準備中</sub>'
-            res = f'**{JA[r["fav"]]}** {r["pf"]:.0%}（{verdict(r["pf"])}）'
-            winner = v['winner']
-            upset = winner != r['fav']
-            this = f'{JA[winner]}の勝ち<br>ゲージ {v["gauge"]}・{v["sec"]} 秒' + ('<br>**番狂わせ**' if upset else '')
-            L.append(f'| {cell} | 第 {r["k"]} 試合<br>{JA[r["a"]]} 対 {JA[r["b"]]} | {res} | {this} | {r["note"]} |')
-        L.append('')
-    L += ['---', '', '動画は [`ladder/make_video.py`](../ladder/make_video.py) で作り直せます。'
-          '例：`python ladder/make_video.py out.mp4 pbt:ppo`', '']
+    vid = [r for r in rows if r['v'].get('yt')]
+    L = ['# 試合ガイド：本番の総当たり', '',
+         '本番では 8 手法が全員と 256 試合ずつ戦いました（全 28 組）。',
+         f'そのうち **{len(vid)} 試合を動画にしました**。サムネイルを押すと YouTube（音なし・30 秒〜1 分半）が開きます。', '',
+         'サムネイルは、その組み合わせの試合の 1 場面を、勝った側の選手の肩ごしに描いたものです。', '',
+         '## 動画で見る', '']
+    cells = []
+    for r in vid:
+        v = r['v']
+        upset = v['winner'] != r['fav']
+        cap = (f'<b>第 {r["k"]} 試合</b><br>{JA[r["a"]]} 対 {JA[r["b"]]}<br>'
+               f'<sub>この試合：{JA[v["winner"]]}の勝ち（{v["gauge"]}）' + ('・番狂わせ' if upset else '') + '</sub>')
+        cells.append(f'<a href="https://youtu.be/{v["yt"]}"><img src="images/matches/{r["k"]:02d}.jpg" width="260"></a><br>{cap}')
+    L.append('<table>')
+    for x in range(0, len(cells), 3):
+        L.append('<tr>' + ''.join(f'<td width="33%" valign="top">{c}</td>' for c in cells[x:x + 3]) + '</tr>')
+    L += ['</table>', '',
+          '- **この試合**：動画にした 1 試合の結果です。256 試合の結果と逆になったものを「番狂わせ」としています。', '',
+          '## 全 28 組の結果', '',
+          '| 組 | 組み合わせ | 256 試合の結果 | 動画 | ひとこと |', '|---|---|---|---|---|']
+    for r in rows:
+        v = r['v']
+        res = f'**{JA[r["fav"]]}** {r["pf"]:.0%}（{verdict(r["pf"])}）'
+        link = f'[見る](https://youtu.be/{v["yt"]})' if v.get('yt') else '―'
+        L.append(f'| {r["k"]} | {JA[r["a"]]} 対 {JA[r["b"]]} | {res} | {link} | {r["note"]} |')
+    L += ['', '各手法の中身は [8 つの手法](02_methods.md) にあります。', '', '---', '',
+          '動画は [`ladder/make_video.py`](../ladder/make_video.py)、サムネイルは '
+          '[`tools/make_pov_thumbs.py`](../tools/make_pov_thumbs.py) で作り直せます。', '']
     open(os.path.join(ROOT, 'docs', 'matches.md'), 'w', encoding='utf-8').write('\n'.join(L))
     print('docs/matches.md', len(rows), 'rows')
 

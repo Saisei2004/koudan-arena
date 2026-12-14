@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://youtu.be/l1pNxBLZTpk"><img src="docs/images/thumbnail.jpg" width="560" alt="まとめ動画（YouTube・約 4 分半・音なし）"></a><br>
-  <sub>画像を押すと YouTube でまとめ動画（約 4 分半・音なし）が開きます。全 28 試合の動画は <a href="docs/matches.md">試合ガイド</a> から</sub>
+  <sub>画像を押すと YouTube でまとめ動画（約 4 分半・音なし）が開きます。試合ごとの動画は <a href="docs/matches.md">試合ガイド</a> から</sub>
 </p>
 
 ---
@@ -51,11 +51,11 @@
 
 ### 試合を見る
 
-本番の 28 組は、各組 1 試合ずつ動画にしました（YouTube・音なし・30 秒〜1 分半）。全試合とひとこと解説は **[試合ガイド](docs/matches.md)** にあります。まずはこの 3 試合がおすすめです。
+本番から 9 試合を動画にしました（YouTube・音なし・30 秒〜1 分半）。サムネイルは、勝った側の選手の肩ごしの目線です。全試合の一覧とひとこと解説は **[試合ガイド](docs/matches.md)** にあります。まずはこの 3 試合がおすすめです。
 
 | <a href="https://youtu.be/ptdlpqbX5NA"><img src="docs/images/matches/02.jpg" width="260"></a> | <a href="https://youtu.be/pY1mrQnpJFM"><img src="docs/images/matches/05.jpg" width="260"></a> | <a href="https://youtu.be/GF0CfkKxOqw"><img src="docs/images/matches/08.jpg" width="260"></a> |
 |---|---|---|
-| **王者が負けた 1 戦**<br>集団学習 対 真似→強化。256 試合では王者が 62% | **100 対 97 の大接戦**<br>256 試合では王者が 96% の圧勝なのに | **2 位と 3 位の最長戦**<br>78 秒の粘り合い。256 試合では PPO が 57% |
+| **王者が負けた 1 戦**<br>集団学習 対 真似→強化。256 試合では王者が 62% | **100 対 97 の大接戦**<br>256 試合では王者が 96% の圧勝なのに | **2 位と 3 位の長期戦**<br>78 秒の粘り合い。256 試合では PPO が 57% |
 
 ## 一晩の強さの動き
 
@@ -130,7 +130,7 @@ koudan-arena/
 | 8 つの手法を、たとえ話で | [docs/02_methods.md](docs/02_methods.md) |
 | 大会をどう回したか（AI 8 人の動かし方） | [docs/03_how_it_ran.md](docs/03_how_it_ran.md) |
 | 結果を細かく | [docs/04_results.md](docs/04_results.md) |
-| 全 28 試合の動画とひとこと解説 | [docs/matches.md](docs/matches.md) |
+| 試合の動画と全 28 組のひとこと解説 | [docs/matches.md](docs/matches.md) |
 | 一晩の出来事を時系列で | [docs/05_timeline.md](docs/05_timeline.md) |
 | 用語集（Elo・PPO・PFSP など） | [docs/glossary.md](docs/glossary.md) |
 | 担当の AI に実際に渡した指示書 | [docs/original/](docs/original) |

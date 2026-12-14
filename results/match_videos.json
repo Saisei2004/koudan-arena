@@ -1,0 +1,226 @@
+{
+ "1": {
+  "yt": "V-Tn5p5Xb0c",
+  "left": "ppo",
+  "right": "pbt",
+  "winner": "pbt",
+  "gauge": "100 対 22",
+  "sec": 30
+ },
+ "2": {
+  "yt": "ptdlpqbX5NA",
+  "left": "imitation",
+  "right": "pbt",
+  "winner": "imitation",
+  "gauge": "100 対 41",
+  "sec": 46
+ },
+ "3": {
+  "yt": "KF4Om7_45vw",
+  "left": "master",
+  "right": "pbt",
+  "winner": "pbt",
+  "gauge": "100 対 54",
+  "sec": 48
+ },
+ "4": {
+  "yt": "dQcRDnu40n4",
+  "left": "qlearn",
+  "right": "pbt",
+  "winner": "pbt",
+  "gauge": "100 対 0",
+  "sec": 30
+ },
+ "5": {
+  "yt": "pY1mrQnpJFM",
+  "left": "league",
+  "right": "pbt",
+  "winner": "pbt",
+  "gauge": "100 対 97",
+  "sec": 47
+ },
+ "6": {
+  "yt": "ejwJ-vC07UY",
+  "left": "pbt",
+  "right": "codeevo",
+  "winner": "pbt",
+  "gauge": "100 対 20",
+  "sec": 24
+ },
+ "7": {
+  "yt": "qfwHXx1wzoA",
+  "left": "search",
+  "right": "pbt",
+  "winner": "pbt",
+  "gauge": "100 対 10",
+  "sec": 21
+ },
+ "8": {
+  "yt": "GF0CfkKxOqw",
+  "left": "imitation",
+  "right": "ppo",
+  "winner": "imitation",
+  "gauge": "100 対 86",
+  "sec": 78
+ },
+ "9": {
+  "yt": "22ljSp7eKDc",
+  "left": "ppo",
+  "right": "master",
+  "winner": "ppo",
+  "gauge": "100 対 0",
+  "sec": 22
+ },
+ "10": {
+  "yt": null,
+  "left": "ppo",
+  "right": "qlearn",
+  "winner": "qlearn",
+  "gauge": "100 対 10",
+  "sec": 27
+ },
+ "11": {
+  "yt": null,
+  "left": "league",
+  "right": "ppo",
+  "winner": "ppo",
+  "gauge": "100 対 0",
+  "sec": 20
+ },
+ "12": {
+  "yt": null,
+  "left": "codeevo",
+  "right": "ppo",
+  "winner": "ppo",
+  "gauge": "100 対 1",
+  "sec": 23
+ },
+ "13": {
+  "yt": null,
+  "left": "ppo",
+  "right": "search",
+  "winner": "ppo",
+  "gauge": "100 対 0",
+  "sec": 27
+ },
+ "14": {
+  "yt": null,
+  "left": "imitation",
+  "right": "master",
+  "winner": "imitation",
+  "gauge": "100 対 78",
+  "sec": 35
+ },
+ "15": {
+  "yt": null,
+  "left": "qlearn",
+  "right": "imitation",
+  "winner": "qlearn",
+  "gauge": "100 対 82",
+  "sec": 50
+ },
+ "16": {
+  "yt": null,
+  "left": "imitation",
+  "right": "league",
+  "winner": "imitation",
+  "gauge": "100 対 71",
+  "sec": 44
+ },
+ "17": {
+  "yt": null,
+  "left": "imitation",
+  "right": "codeevo",
+  "winner": "imitation",
+  "gauge": "100 対 57",
+  "sec": 58
+ },
+ "18": {
+  "yt": null,
+  "left": "search",
+  "right": "imitation",
+  "winner": "imitation",
+  "gauge": "100 対 52",
+  "sec": 30
+ },
+ "19": {
+  "yt": null,
+  "left": "master",
+  "right": "qlearn",
+  "winner": "master",
+  "gauge": "100 対 52",
+  "sec": 30
+ },
+ "20": {
+  "yt": null,
+  "left": "league",
+  "right": "master",
+  "winner": "master",
+  "gauge": "100 対 55",
+  "sec": 49
+ },
+ "21": {
+  "yt": null,
+  "left": "codeevo",
+  "right": "master",
+  "winner": "master",
+  "gauge": "100 対 62",
+  "sec": 52
+ },
+ "22": {
+  "yt": null,
+  "left": "search",
+  "right": "master",
+  "winner": "master",
+  "gauge": "100 対 12",
+  "sec": 29
+ },
+ "23": {
+  "yt": null,
+  "left": "qlearn",
+  "right": "league",
+  "winner": "qlearn",
+  "gauge": "100 対 1",
+  "sec": 32
+ },
+ "24": {
+  "yt": null,
+  "left": "qlearn",
+  "right": "codeevo",
+  "winner": "qlearn",
+  "gauge": "100 対 40",
+  "sec": 53
+ },
+ "25": {
+  "yt": null,
+  "left": "qlearn",
+  "right": "search",
+  "winner": "qlearn",
+  "gauge": "100 対 6",
+  "sec": 26
+ },
+ "26": {
+  "yt": null,
+  "left": "league",
+  "right": "codeevo",
+  "winner": "league",
+  "gauge": "100 対 22",
+  "sec": 54
+ },
+ "27": {
+  "yt": null,
+  "left": "search",
+  "right": "league",
+  "winner": "league",
+  "gauge": "100 対 4",
+  "sec": 36
+ },
+ "28": {
+  "yt": null,
+  "left": "codeevo",
+  "right": "search",
+  "winner": "search",
+  "gauge": "100 対 0",
+  "sec": 24
+ }
+}

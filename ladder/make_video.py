@@ -96,7 +96,7 @@ def main():
         with torch.no_grad():
             fr = play_one(a, b, 100 + k, f'v{k}')
         print(a, b, len(fr), 'frames', fr[-1]['gauge'], flush=True)
-        render(fr, pipe, k + 1, os.environ.get('VTITLE', '途中提出どうしの対戦'), a, b)
+        render(fr, pipe, int(os.environ.get('VIDX', k + 1)), os.environ.get('VTITLE', '途中提出どうしの対戦'), a, b)
     pipe.stdin.close()
     pipe.wait()
     print(out)

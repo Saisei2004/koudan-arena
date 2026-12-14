@@ -1,0 +1,9 @@
+ppo 対 基準ボット（BaselineBot）  api.load_entry("ppo", 64)、64 試合同時 × 4 回、陣営入れ替え込み
+GPU: NVIDIA RTX 6000 Ada Generation
+  seed 1000  ppo=青  勝 64 負 0 分 0  考える時間 17.9ms
+  seed 1001  ppo=オレンジ  勝 64 負 0 分 0  考える時間 17.9ms
+  seed 1002  ppo=青  勝 64 負 0 分 0  考える時間 17.7ms
+  seed 1003  ppo=オレンジ  勝 64 負 0 分 0  考える時間 18.1ms
+合計 256 試合: 勝 256 負 0 分 0  勝率 1.000
+考える時間（act 1 回の平均、64 試合ぶん）: 17.9ms（上限 50ms）
+GPU メモリ最大: 0.06 GB

@@ -1,0 +1,5 @@
+torch>=2.3
+numpy
+pillow
+matplotlib
+mujoco      # 動画を描くときだけ使う

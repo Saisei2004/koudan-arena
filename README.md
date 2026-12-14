@@ -1,9 +1,9 @@
-<h1 align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/brand/logo-dark.svg">
     <img src="docs/images/brand/logo-light.svg" width="560" alt="光弾アリーナ">
   </picture>
-</h1>
+</p>
 
 <p align="center"><b>8 つの AI を一晩戦わせてみた</b></p>
 
